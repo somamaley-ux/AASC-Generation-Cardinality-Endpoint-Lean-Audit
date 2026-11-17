@@ -1,3 +1,5 @@
+> **Superseded legacy documentation.** This describes the old generation-cardinality archive, whose `ClosedGenCert` defines the count as `n = 3`. See [the current construction](README.md) and [legacy status](LEGACY_STATUS.md). The exact old version is preserved at tag `v0.1.0`.
+
 # Release Notes
 
 ## v0.1.0

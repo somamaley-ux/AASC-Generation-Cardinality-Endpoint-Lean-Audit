@@ -1,3 +1,5 @@
+> **Superseded legacy documentation.** This describes the old generation-cardinality archive, whose `ClosedGenCert` defines the count as `n = 3`. See [the current construction](README.md) and [legacy status](LEGACY_STATUS.md). The exact old version is preserved at tag `v0.1.0`.
+
 # Standard Model Carrier Exhaustion / Generation Cardinality A+ Status
 
 The extension manuscript is A+ at the paper-level mechanization surface. The

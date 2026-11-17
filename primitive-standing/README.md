@@ -1,5 +1,7 @@
 # Generation cardinality: primitive-standing Lean construction
 
+This is the current construction selected by the repository's [root README and default build](../README.md). The old `n = 3`-definition endpoint is superseded; its tagged release and history remain available for reproducibility.
+
 Source: Jay Maley, *Generation Cardinality as a Forced Role-Occupancy Endpoint*, primitive-standing edition, 21 September 2026, DOI [10.5281/zenodo.22877229](https://doi.org/10.5281/zenodo.22877229), 30 pages, SHA256 `dec4b1c23439d1de42a10dc7f0b664ef8eeeb3387c1e9fa5c11a6b1857a4540c`.
 
 **Status: verified conditional mathematical construction. This is not an end-to-end physical mechanization, an independently instantiated Standard Model carrier certificate, or a proof of the entire upstream corpus.** The complete-comparison and homogeneous constructional domain is substantive. See [SCOPE_AND_ASSUMPTIONS.md](PrimitiveStanding/SCOPE_AND_ASSUMPTIONS.md), [the final claim audit](PrimitiveStanding/FINAL_READINESS_AUDIT.md), and [verification status](PUBLIC_VERIFICATION.md).

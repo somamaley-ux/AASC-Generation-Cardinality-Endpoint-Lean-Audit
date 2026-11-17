@@ -1,62 +1,40 @@
-# AASC Standard Model Carrier Exhaustion / Generation Cardinality
+# Generation Cardinality: current primitive-standing construction
 
-Manuscript-faithful Lean 4 A+ audit archive for:
+**The old `n = 3`-definition version is superseded.** The current construction is [PrimitiveStanding](primitive-standing/README.md), for Jay Maley's *Generation Cardinality as a Forced Role-Occupancy Endpoint*, primitive-standing edition, DOI [10.5281/zenodo.22877229](https://doi.org/10.5281/zenodo.22877229). The repository's default build now checks this construction and its full declaration audit.
 
-`Generation Cardinality as a Forced Role Occupancy Endpoint`
+**Status: a verified conditional mathematical model, not an end-to-end physical mechanization.** Upstream formation/licensing is an abstract, source-cited premise. A production interpretation of the upstream SM certificates is missing, and the full joint receipt for every admissible charged-parameter choice remains unassembled. These limits are part of the current claim, not discharged by the build.
 
-This repository presents the Standard Model carrier-exhaustion closure together
-with its downstream generation-cardinality extension. It receives the SM-1
-through SM-6 Standard Model deconstruction chain locally and adds the
-open-generation endpoint:
+## Current proof and assumptions
 
-```text
-ClosedGenCert(n) iff n = 3
-```
+The new library constructs the actual edge/rephasing quotient and triangle readers, proves minimal adequate support, constructs finite joint receiving packets, derives the role template and full live union, and proves exact-three necessity with a positive witness. Rank one follows after the architecture theorem. Infinite occurrence candidates are allowed in the structural argument. Complete direct comparison and the homogeneous constructional domain are substantive restrictions.
 
-The mechanized surface is intentionally paper-shaped: it does not replace the
-manuscript, and it does not claim a fresh first-principles reconstruction of the
-entire Standard Model. It gives the manuscript's role-occupancy endpoint a
-typed Lean audit layer, with source artifacts, theorem inventory, and local
-verification kept together.
+The endpoint is `PrimitiveStanding.P0Reception.closed_original_route`. It concludes `Nonempty (ManuscriptCertificate.Closed K M T n) ↔ n = 3` under the explicitly typed licensing and model interfaces. Neither `n = 3` nor rank one is a premise. `P0Reception.target` and the certificate translations use internal record semantics; they are not equivalences to an independently formalized external physical task or upstream certificate. Additional models' admission predicates also require their own interpretation.
 
-## Current Status
+Read the [package overview](primitive-standing/README.md), [scope and imported assumptions](primitive-standing/PrimitiveStanding/SCOPE_AND_ASSUMPTIONS.md), [all-claim audit](primitive-standing/PrimitiveStanding/FINAL_READINESS_AUDIT.md), and [verification evidence](primitive-standing/PUBLIC_VERIFICATION.md) before citing the result.
 
-- `GenerationCardinality` is a standalone Lake target.
-- SM-1 through SM-6 are included locally as received ARC layers.
-- The extension PDF, ZIP, source `main.tex`, and source snapshot are retained
-  under `papers/generation-cardinality/`.
-- The controlling `main.tex` manuscript contains 53 formal environments,
-  represented in `GenerationCardinality.TheoremInventory`.
-- The endpoint theorem surface includes `ClosedGenCert(n) iff n = 3`, the
-  forced role-occupancy theorem, and the ARC handoff theorem anchor.
-- The local audit checks the build, scans for live `axiom`, `sorry`, `admit`,
-  and `unsafe`, and runs focused axiom checks over the endpoint anchors.
-- The scope boundary is the open-generation role-occupancy endpoint, not a
-  change to the SM-6 primitive carrier package.
+## Build the current construction
 
-## Verification
+From the repository root, with Elan installed:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File scripts/check-generation-cardinality-audit.ps1 -SkipLakeUpdate
+lake exe cache get
+lake build
 ```
 
-## Main Lean Anchors
+The first command optionally downloads the dependency cache. The default build targets `PrimitiveStanding` and `PrimitiveStanding.Audit`, including the regression modules and the all-declaration axiom audit. It does not register or build the superseded generation certificate or the legacy SM libraries.
 
-- `GenerationCardinality.OpenGenerationArena`
-- `GenerationCardinality.CandidateCardinalityArena`
-- `GenerationCardinality.GenerationRoleCertificate`
-- `GenerationCardinality.CardinalityEndpointCertificate`
-- `GenerationCardinality.cardinality_endpoint_certificate_closure`
-- `GenerationCardinality.closed_generation_certificate_iff_three`
-- `GenerationCardinality.generation_cardinality_as_forced_role_occupancy_endpoint`
-- `GenerationCardinality.arc_handoff`
-- `GenerationCardinality.generation_cardinality_scope_boundary`
-- `GenerationCardinality.a_plus_inventory_complete`
+For the complete verifier, including direct regression runs, dependency-pin checks, claim locators, source hashes and the negative axiom probe:
 
-## Claim Boundary
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File primitive-standing/scripts/check-primitive-standing.ps1 -Clean
+```
 
-This archive supports the strongest verified reading of the extension:
-the SM-6 carrier-exhaustion closure is received locally, and generation
-cardinality is treated as a forced role-occupancy endpoint over that AASC/ARC
-machinery. It leaves numerical CKM/PMNS/CP values, untyped generation-holonomy
-imports, and model-by-model BSM phenomenology outside the mechanized claim.
+The `primitive-standing/` directory is also independently buildable. Both package entry points use Lean `v4.28.0` and Mathlib commit `8f9d9cff6bd728b17a24e163c9402775d9e6a365`; retain the manifests when reproducing the proofs.
+
+## Superseded archive and reproducibility
+
+The legacy `GenerationCardinality/Arena.lean` defines `ClosedGenCert n` as `n = 3`. Its headline equivalence therefore does not independently derive the count. That generation endpoint is superseded by the current construction; the current library imports none of those definitions.
+
+The old [v0.1.0 tagged release](https://github.com/somamaley-ux/AASC-Standard-Model-Carrier-Exhaustion-Generation-Cardinality/releases/tag/v0.1.0), its assets, and Git history are preserved. For the exact old code, manuscript and build configuration, use [commit 96858ce](https://github.com/somamaley-ux/AASC-Standard-Model-Carrier-Exhaustion-Generation-Cardinality/tree/96858ce40ea5640a7570d9b2eddbee3b478be1dc). The old root libraries, papers and audit records retained on `main` are historical material, not the current formalization. See [LEGACY_STATUS.md](LEGACY_STATUS.md).
+
+This update creates no new release and rewrites no history. Superseding the old generation endpoint does not claim that this package independently proves the upstream Standard Model corpus.

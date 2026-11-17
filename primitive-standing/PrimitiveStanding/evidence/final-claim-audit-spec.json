@@ -1,0 +1,364 @@
+[
+  {
+    "claim": "2.1",
+    "source": "manuscript/sections/02_duties.tex",
+    "source_line": 5,
+    "declarations": [
+      "PrimitiveStanding.InheritedLicensing.Received",
+      "PrimitiveStanding.JointReceiver.Equations",
+      "PrimitiveStanding.PhysicalReceipt.Receipt",
+      "PrimitiveStanding.P0Reception.target"
+    ],
+    "status": "internal duty interpretation; licensing imported"
+  },
+  {
+    "claim": "3.1",
+    "source": "manuscript/sections/03_minimality.tex",
+    "source_line": 23,
+    "declarations": [
+      "PrimitiveStanding.Capacity",
+      "PrimitiveStanding.ReversalCapacity"
+    ],
+    "status": "actual quotient definitions"
+  },
+  {
+    "claim": "3.2",
+    "source": "manuscript/sections/03_minimality.tex",
+    "source_line": 36,
+    "declarations": [
+      "PrimitiveStanding.capacity_iff",
+      "PrimitiveStanding.reversal_capacity_iff",
+      "PrimitiveStanding.ArchitectureBounds.ordinary_capacity_minimal"
+    ],
+    "status": "proved under stated coefficient nonvacuity"
+  },
+  {
+    "claim": "3.3",
+    "source": "manuscript/sections/03_minimality.tex",
+    "source_line": 73,
+    "declarations": [
+      "PrimitiveStanding.MinimalLive",
+      "PrimitiveStanding.minimal_live_iff_three",
+      "PrimitiveStanding.deletion_minimal_iff_three",
+      "PrimitiveStanding.every_vertex_live_triangle"
+    ],
+    "status": "proved; arbitrary carriers"
+  },
+  {
+    "claim": "3.4",
+    "source": "manuscript/sections/03_minimality.tex",
+    "source_line": 119,
+    "declarations": [
+      "PrimitiveStanding.GeneralJoint.Reception"
+    ],
+    "status": "abstract target package, as stated"
+  },
+  {
+    "claim": "3.5",
+    "source": "manuscript/sections/03_minimality.tex",
+    "source_line": 136,
+    "declarations": [
+      "PrimitiveStanding.GeneralJoint.minimal_iff_three",
+      "PrimitiveStanding.GeneralJoint.least_cardinality"
+    ],
+    "status": "Reception and candidate adequacy explicit"
+  },
+  {
+    "claim": "3.6",
+    "source": "manuscript/sections/03_minimality.tex",
+    "source_line": 170,
+    "declarations": [
+      "PrimitiveStanding.GeneralJoint.minimum_of_bounds"
+    ],
+    "status": "abstract matching bounds, as stated"
+  },
+  {
+    "claim": "3.7",
+    "source": "manuscript/sections/03_minimality.tex",
+    "source_line": 184,
+    "declarations": [
+      "PrimitiveStanding.GeneralJoint.capacity_minimal_iff_three",
+      "PrimitiveStanding.GeneralCapacity.complete_iff_three"
+    ],
+    "status": "invariance/obstruction/positive assumptions explicit"
+  },
+  {
+    "claim": "3.8",
+    "source": "manuscript/sections/03_minimality.tex",
+    "source_line": 224,
+    "declarations": [
+      "PrimitiveStanding.GeneralJoint.original_closed_iff",
+      "PrimitiveStanding.GeneralJoint.original_closed_iff_minimum",
+      "PrimitiveStanding.P0Reception.closed_original_route"
+    ],
+    "status": "abstract original bridge; P0 internal instance proved"
+  },
+  {
+    "claim": "3.9",
+    "source": "manuscript/sections/03_minimality.tex",
+    "source_line": 263,
+    "declarations": [
+      "PrimitiveStanding.GeneralTemplate.Uniform",
+      "PrimitiveStanding.GeneralTemplate.template",
+      "PrimitiveStanding.GeneralTemplate.full_live_union"
+    ],
+    "status": "uniform reception hypothesis; internal P0 constructor"
+  },
+  {
+    "claim": "3.10",
+    "source": "manuscript/sections/03_minimality.tex",
+    "source_line": 347,
+    "declarations": [
+      "PrimitiveStanding.SelectorObstruction.no_equivariant_selector"
+    ],
+    "status": "proved"
+  },
+  {
+    "claim": "3.11",
+    "source": "manuscript/sections/03_minimality.tex",
+    "source_line": 374,
+    "declarations": [
+      "PrimitiveStanding.GeneralEnrichment.factorization_iff",
+      "PrimitiveStanding.GeneralEnrichment.family_iff"
+    ],
+    "status": "abstract proposed surjection and original readers"
+  },
+  {
+    "claim": "4.1",
+    "source": "manuscript/sections/04_joint_realization.tex",
+    "source_line": 17,
+    "declarations": [
+      "PrimitiveStanding.PacketAlgebra.shared_multiplicity",
+      "PrimitiveStanding.JointReceiver.Charge"
+    ],
+    "status": "displayed normalized anomaly equations"
+  },
+  {
+    "claim": "4.2",
+    "source": "manuscript/sections/04_joint_realization.tex",
+    "source_line": 81,
+    "declarations": [
+      "PrimitiveStanding.JointReceiver.uniform_receipt",
+      "PrimitiveStanding.PhysicalReceipt.construct",
+      "PrimitiveStanding.DiracCP.displayed_yukawa_cp",
+      "PrimitiveStanding.DiracCP.received_yukawa_cp"
+    ],
+    "status": "constructed existence; licensing imported; all-parameter full packet unassembled"
+  },
+  {
+    "claim": "4.3",
+    "source": "manuscript/sections/04_joint_realization.tex",
+    "source_line": 165,
+    "declarations": [
+      "PrimitiveStanding.PhysicalQuotient.weak_iff_class",
+      "PrimitiveStanding.IntrinsicProjectors.inventoryEquiv",
+      "PrimitiveStanding.CoefficientTransport.circleQuotient",
+      "PrimitiveStanding.LoopReaders.physical_loop_factorization"
+    ],
+    "status": "actual quotient, circle convention and closed phase loops"
+  },
+  {
+    "claim": "4.4",
+    "source": "manuscript/sections/04_joint_realization.tex",
+    "source_line": 204,
+    "declarations": [
+      "PrimitiveStanding.NumericalReceipt.construct",
+      "PrimitiveStanding.NumericalReceipt.manuscriptPositive",
+      "PrimitiveStanding.NumericalOccupation.roleEquiv",
+      "PrimitiveStanding.DiracCP.numerical_yukawa_cp_violated"
+    ],
+    "status": "exact numerical packet; licensing imported"
+  },
+  {
+    "claim": "4.5",
+    "source": "manuscript/sections/04_joint_realization.tex",
+    "source_line": 257,
+    "declarations": [
+      "PrimitiveStanding.GeneratedUses.eval_transport",
+      "PrimitiveStanding.GeneratedUses.failure_preserved",
+      "PrimitiveStanding.ReceiverInventory.interpret",
+      "PrimitiveStanding.AttachmentMeaning.all_meanings"
+    ],
+    "status": "actual finite matrix grammar and meanings"
+  },
+  {
+    "claim": "5.1",
+    "source": "manuscript/sections/05_endpoint.tex",
+    "source_line": 12,
+    "declarations": [
+      "PrimitiveStanding.PhysicalReceipt.construct",
+      "PrimitiveStanding.P0Reception.uniform",
+      "PrimitiveStanding.P0Reception.uniform_adequacy"
+    ],
+    "status": "constructed internal P0 under licensing"
+  },
+  {
+    "claim": "5.2",
+    "source": "manuscript/sections/05_endpoint.tex",
+    "source_line": 22,
+    "declarations": [
+      "PrimitiveStanding.P0Reception.least_cost",
+      "PrimitiveStanding.JointArchitecture.all_completions_isomorphic"
+    ],
+    "status": "proved internal-model minimum"
+  },
+  {
+    "claim": "5.3",
+    "source": "manuscript/sections/05_endpoint.tex",
+    "source_line": 45,
+    "declarations": [
+      "PrimitiveStanding.ManuscriptCertificate.Preassignment",
+      "PrimitiveStanding.ManuscriptCertificate.Closed",
+      "PrimitiveStanding.ManuscriptCertificate.certificateEquiv"
+    ],
+    "status": "internal source-clause presentation and inverse translation"
+  },
+  {
+    "claim": "5.4",
+    "source": "manuscript/sections/05_endpoint.tex",
+    "source_line": 59,
+    "declarations": [
+      "PrimitiveStanding.P0Reception.closed_original_route",
+      "PrimitiveStanding.ManuscriptCertificate.full_live_union",
+      "PrimitiveStanding.ManuscriptCertificate.homogeneous_orbit"
+    ],
+    "status": "conditional endpoint; no finite candidate/count/rank premise"
+  },
+  {
+    "claim": "5.5",
+    "source": "manuscript/sections/05_endpoint.tex",
+    "source_line": 83,
+    "declarations": [
+      "PrimitiveStanding.RealRank.roleQuotient",
+      "PrimitiveStanding.RealRank.roleCircle",
+      "PrimitiveStanding.RealRank.role_finrank"
+    ],
+    "status": "proved downstream"
+  },
+  {
+    "claim": "6.1",
+    "source": "manuscript/sections/06_primitive_standing.tex",
+    "source_line": 12,
+    "declarations": [
+      "PrimitiveStanding.SourceCorrespondence.CapacityAdequate",
+      "PrimitiveStanding.SourceCorrespondence.Primitive"
+    ],
+    "status": "internal original-work interpretation"
+  },
+  {
+    "claim": "6.2",
+    "source": "manuscript/sections/06_primitive_standing.tex",
+    "source_line": 44,
+    "declarations": [
+      "PrimitiveStanding.SourceCorrespondence.primitive_iff_three",
+      "PrimitiveStanding.PrimitiveExports.no_infinite_primitive"
+    ],
+    "status": "proved conditional standing"
+  },
+  {
+    "claim": "6.3",
+    "source": "manuscript/sections/06_primitive_standing.tex",
+    "source_line": 83,
+    "declarations": [
+      "PrimitiveStanding.ManuscriptCertificate.standing_occupation"
+    ],
+    "status": "specified live class and actual supplied record"
+  },
+  {
+    "claim": "6.4",
+    "source": "manuscript/sections/06_primitive_standing.tex",
+    "source_line": 117,
+    "declarations": [
+      "PrimitiveStanding.SourceCorrespondence.nonpromotion"
+    ],
+    "status": "unchanged-work condition retained"
+  },
+  {
+    "claim": "6.5",
+    "source": "manuscript/sections/06_primitive_standing.tex",
+    "source_line": 155,
+    "declarations": [
+      "PrimitiveStanding.PrimitiveExports.work_equivalent"
+    ],
+    "status": "adequacy equivalence for every proper support assumed as source"
+  },
+  {
+    "claim": "6.6",
+    "source": "manuscript/sections/06_primitive_standing.tex",
+    "source_line": 192,
+    "declarations": [
+      "PrimitiveStanding.SourceCorrespondence.relational_count",
+      "PrimitiveStanding.SourceCorrespondence.physical_occupants_three"
+    ],
+    "status": "arbitrary nonempty receipt relation; receiving eligibility external"
+  },
+  {
+    "claim": "6.7",
+    "source": "manuscript/sections/06_primitive_standing.tex",
+    "source_line": 219,
+    "declarations": [
+      "PrimitiveStanding.ReaderDescent.descent_iff_fibre_constant",
+      "PrimitiveStanding.UseProfileDescent.unique_profile_descent"
+    ],
+    "status": "original readers supplied; exact criterion and profile quotient proved"
+  },
+  {
+    "claim": "6.8",
+    "source": "manuscript/sections/06_primitive_standing.tex",
+    "source_line": 262,
+    "declarations": [
+      "PrimitiveStanding.GroundedAuthority.conservative_closure",
+      "PrimitiveStanding.GroundedAuthority.derived_grounds"
+    ],
+    "status": "actual finite proof trees; macro expansion premises explicit"
+  },
+  {
+    "claim": "all-n rank",
+    "source": "manuscript/sections/05_endpoint.tex",
+    "source_line": 91,
+    "declarations": [
+      "PrimitiveStanding.CompleteRank.integral_finrank_complete",
+      "PrimitiveStanding.CompleteRank.finrank_complete"
+    ],
+    "status": "proved"
+  },
+  {
+    "claim": "oriented decoration",
+    "source": "manuscript/sections/05_endpoint.tex",
+    "source_line": 80,
+    "declarations": [
+      "PrimitiveStanding.DecoratedAction.orientationPreserving_eq",
+      "PrimitiveStanding.DecoratedAction.matching_orientation_orbit"
+    ],
+    "status": "proved for actual orientation; no arbitrary decorated homogeneity"
+  },
+  {
+    "claim": "whole-use profile",
+    "source": "manuscript/sections/06_primitive_standing.tex",
+    "source_line": 239,
+    "declarations": [
+      "PrimitiveStanding.UseProfileDescent.profile_descent_iff",
+      "PrimitiveStanding.UseProfileDescent.unique_profile_descent"
+    ],
+    "status": "proved exact quotient criterion"
+  },
+  {
+    "claim": "capacity/current",
+    "source": "manuscript/sections/06_primitive_standing.tex",
+    "source_line": 294,
+    "declarations": [
+      "PrimitiveStanding.ReceivingScope.capacity_and_current",
+      "PrimitiveStanding.ReceivingScope.zero_current_received"
+    ],
+    "status": "actual alternative finite receiving points; no dynamics"
+  },
+  {
+    "claim": "two-step complement",
+    "source": "manuscript/sections/06_exports.tex",
+    "source_line": 6,
+    "declarations": [
+      "PrimitiveStanding.ReceivingScope.complementary_response"
+    ],
+    "status": "proved from idempotence"
+  }
+]

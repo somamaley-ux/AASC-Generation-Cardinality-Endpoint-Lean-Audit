@@ -1,0 +1,5 @@
+*
+!.gitignore
+!result.json
+!source-hash-check.json
+!manuscript-declaration-locators.json
